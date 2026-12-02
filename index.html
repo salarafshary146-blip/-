@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101323"><title>کارتون‌ساز رایگان</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#0d1020;--card:#171c30;--card2:#202740;--line:#303a58;--text:#f7f7ff;--muted:#a8b0c8;--purple:#9b7bff;--mint:#54dfc8;--pink:#ff82b9}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#38275e 0,transparent 36%),radial-gradient(ellipse at 0 80%,#123b48 0,transparent 30%),var(--bg);color:var(--text);font-family:Vazirmatn,Arial,sans-serif}.wrap{max-width:1150px;margin:auto;padding:20px}.top{display:flex;justify-content:space-between;align-items:center;gap:10px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:21px}.logo{width:43px;height:43px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(135deg,var(--purple),var(--pink));font-size:22px}.free{font-size:12px;color:#9af2d9;border:1px solid #286a60;background:#12332f;padding:7px 12px;border-radius:30px}.hero{text-align:center;padding:30px 8px 24px}.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.3;margin:0 0 10px}.gradient{background:linear-gradient(90deg,#b8a5ff,#ff9bc9,#73ebd7);background-clip:text;color:transparent}.hero p{margin:0;color:var(--muted);font-size:14px}.layout{display:grid;grid-template-columns: .92fr 1.08fr;gap:17px;align-items:start}.card{background:linear-gradient(155deg,#1a2035,#13192a);border:1px solid var(--line);border-radius:21px;padding:19px;box-shadow:0 18px 45px #0003}.card h2{font-size:17px;margin:0 0 16px}.field{margin-bottom:14px}.field label{display:block;font-size:13px;color:#d1d7e9;margin-bottom:7px}.field textarea,.field input[type=text],.field select{width:100%;border:1px solid #3b4664;background:#101629;color:white;border-radius:12px;padding:11px 12px;font:inherit;outline:none}.field textarea{min-height:100px;resize:vertical;line-height:1.9}.field textarea:focus,.field input:focus,.field select:focus{border-color:var(--purple);box-shadow:0 0 0 3px #9b7bff22}.row{display:grid;grid-template-columns:1fr 1fr;gap:11px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{border:1px solid #3b4664;background:#11182b;color:#d0d6e9;border-radius:11px;padding:8px 11px;font:inherit;font-size:12px;cursor:pointer}.chip.active{background:#35285b;border-color:var(--purple);color:#fff}.upload{border:1px dashed #626e8e;border-radius:12px;padding:12px;text-align:center;color:#bac3da;font-size:12px;cursor:pointer;display:block}.upload input{display:none}.btn{width:100%;border:0;border-radius:13px;padding:13px;background:linear-gradient(100deg,#8e70ff,#c66ce7,#ff82b9);color:#fff;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 8px 25px #a16dff33}.btn:disabled{opacity:.45;cursor:not-allowed}.subbtn{border:1px solid #414d6c;background:#202941;color:#f3f4ff;border-radius:11px;padding:10px 12px;font:inherit;font-size:12px;cursor:pointer;flex:1}.subbtn:disabled{opacity:.4;cursor:not-allowed}.preview{aspect-ratio:16/9;background:#080d1b;border:1px solid #35405d;border-radius:16px;overflow:hidden;position:relative}.preview canvas{width:100%;height:100%;display:block}.placeholder{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#aab5ce;pointer-events:none}.placeholder b{color:#f3f4ff;display:block;margin:7px}.actions{display:flex;gap:8px;margin-top:12px}.status{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin:12px 1px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#6c7895;margin-left:6px}.dot.on{background:var(--mint);box-shadow:0 0 12px var(--mint)}.output{background:#101629;border:1px solid #2e3955;border-radius:13px;padding:12px;margin-top:13px;display:none}.output h3{font-size:13px;margin:0 0 7px}.output p{font-size:12px;color:#c2cbe0;line-height:1.9;margin:0}.tips{font-size:11px;color:#9da8c3;line-height:1.9;margin:12px 2px 0}.footer{text-align:center;color:#75809c;font-size:11px;margin:22px 0 4px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.wrap{padding:14px}.hero{padding:23px 4px}.top{margin-bottom:4px}}
+</style></head><body><div class="wrap">
+<header class="top"><div class="brand"><div class="logo">🎬</div>کارتون‌ساز</div><span class="free">✦ رایگان · بدون ثبت‌نام</span></header>
+<section class="hero"><h1>داستانت رو زنده کن؛ <span class="gradient">کارتون بساز!</span></h1><p>صحنه را توصیف کن، شخصیت انتخاب کن و ویدیوی متحرک خودت را ذخیره کن.</p></section>
+<main class="layout"><section class="card"><h2>✨ استودیوی ساخت</h2>
+<div class="field"><label for="story">داستان یا توضیح صحنه</label><textarea id="story" placeholder="مثلاً: یک خرگوش کوچولو در جنگل جادویی دنبال یک ستاره می‌گردد..."></textarea></div>
+<div class="field"><label>ظاهر شخصیت</label><div class="chips" id="chars"><button class="chip active" data-char="cat">🐱 گربه</button><button class="chip" data-char="rabbit">🐰 خرگوش</button><button class="chip" data-char="bear">🐻 خرس</button><button class="chip" data-char="robot">🤖 ربات</button></div></div>
+<div class="field"><label>سبک تصویر</label><div class="chips" id="styles"><button class="chip active" data-style="فانتزی سه‌بعدی">سه‌بعدی فانتزی</button><button class="chip" data-style="انیمه">انیمه</button><button class="chip" data-style="کودکانه">کودکانه</button><button class="chip" data-style="استاپ‌موشن">استاپ‌موشن</button></div></div>
+<div class="row"><div class="field"><label for="duration">مدت</label><select id="duration"><option value="5">۵ ثانیه</option><option value="10">۱۰ ثانیه</option><option value="15">۱۵ ثانیه</option></select></div><div class="field"><label for="ratio">اندازه ویدیو</label><select id="ratio"><option value="wide">افقی ۱۶:۹</option><option value="tall">عمودی ۹:۱۶</option><option value="square">مربعی ۱:۱</option></select></div></div>
+<div class="field"><label>عکس مرجع (اختیاری)</label><label class="upload">📷 انتخاب عکس از گوشی<input type="file" id="photo" accept="image/*"></label><div class="tips" id="photoName"></div></div>
+<button class="btn" id="make">🚀 ساخت کارتون متحرک (رایگان)</button>
+<div style="height:12px"></div>
+<button class="btn" id="realAI" style="background:linear-gradient(100deg,#20a88d,#2879c7)">✨ تولید ویدیوی واقعی با هوش مصنوعی</button>
+<div class="tips">برای این دکمه، سرور پشتیبان باید اجرا باشد و کلید Agnes فقط روی سرور تنظیم شود؛ کلید را داخل این صفحه وارد نکن.</div>
+<p class="tips">این نسخه رایگان، انیمیشن ساده را داخل مرورگر می‌سازد و خروجی WebM می‌دهد. برای تولید واقعی ویدیوی هوش مصنوعی از متن/عکس، اتصال به یک مدل یا سرویس AI لازم است؛ این نسخه ادعای تولید AI واقعی ندارد.</p>
+</section>
+<section class="card"><h2>🎞️ پیش‌نمایش و ذخیره</h2><div class="preview" id="preview"><canvas id="canvas" width="960" height="540"></canvas><div class="placeholder" id="placeholder"><div style="font-size:42px">🌈</div><b>آماده ساخت اولین کارتون؟</b><span>داستانت رو بنویس و دکمه ساخت رو بزن.</span></div></div>
+<div class="status"><span><i class="dot" id="dot"></i><span id="state">منتظر داستان تو هستم</span></span><span id="clock">۰۰:۰۰</span></div>
+<div class="actions"><button class="subbtn" id="again" disabled>↻ ساخت دوباره</button><button class="subbtn" id="save" disabled>⬇ ذخیره ویدیو</button><button class="subbtn" id="voice">🔊 خواندن داستان</button></div>
+<div class="output" id="summary"><h3>📝 داستان تو</h3><p id="summaryText"></p></div>
+</section></main><div class="footer">کارتون‌ساز رایگان · مناسب مرورگر اندروید</div></div>
+
+<script>
+const realBtn=document.getElementById('realAI');
+if(realBtn) realBtn.addEventListener('click', async ()=>{
+ const prompt=document.getElementById('story').value.trim();
+ if(!prompt){document.getElementById('state').textContent='اول داستانت را بنویس';return;}
+ realBtn.disabled=true; document.getElementById('state').textContent='در حال ارسال درخواست به موتور ویدیو...';
+ try{
+  const res=await fetch('/api/video',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+   prompt: prompt + '. Animated cartoon, consistent cute characters, smooth motion, colorful family-friendly scene.',
+   seconds: Number(document.getElementById('duration').value),
+   aspect_ratio: document.getElementById('ratio').value==='tall'?'9:16':(document.getElementById('ratio').value==='square'?'1:1':'16:9'),
+   style: document.querySelector('#styles .chip.active')?.dataset.style || 'فانتزی سه‌بعدی',
+   character: document.querySelector('#chars .chip.active')?.textContent || 'شخصیت کارتونی'
+  })});
+  const data=await res.json();
+  if(!res.ok) throw new Error(data.detail || 'خطا در سرور');
+  document.getElementById('state').textContent='درخواست ثبت شد؛ در حال آماده‌سازی ویدیو...';
+  const job=data.video_id || data.id;
+  if(!job) throw new Error('شناسه ویدیو از سرویس دریافت نشد');
+  let finished=false;
+  for(let i=0;i<90;i++){
+   await new Promise(r=>setTimeout(r,5000));
+   const poll=await fetch('/api/video/'+encodeURIComponent(job));
+   const p=await poll.json();
+   if(!poll.ok) throw new Error(p.detail||'خطا در بررسی وضعیت');
+   if(p.status==='completed' && p.url){
+    document.getElementById('preview').innerHTML='<video controls playsinline style="width:100%;height:100%;object-fit:contain" src="'+p.url+'"></video>';
+    document.getElementById('state').textContent='ویدیوی هوش مصنوعی آماده شد';
+    document.getElementById('save').disabled=false;
+    const a=document.createElement('a');a.href=p.url;a.target='_blank';a.rel='noopener';a.textContent='باز کردن / ذخیره ویدیوی تولیدشده';a.style='display:block;color:#9ee8da;margin-top:12px;text-align:center;font-size:13px';document.getElementById('summary').appendChild(a);
+    finished=true;break;
+   }
+   if(p.status==='failed') throw new Error(p.error||'تولید ویدیو ناموفق بود');
+   document.getElementById('state').textContent='در حال تولید ویدیو... '+(p.progress??'');
+  }
+  if(!finished) throw new Error('ساخت ویدیو طول کشید؛ بعداً دوباره وضعیت را بررسی کن.');
+ }catch(e){document.getElementById('state').textContent='خطا: '+e.message;}
+ finally{realBtn.disabled=false;}
+});
+</script>
+
+<script>
+const $=x=>document.getElementById(x),c=$('canvas'),g=c.getContext('2d');let character='cat',style='فانتزی سه‌بعدی',photo=null,rec=null,chunks=[],blob=null,frame=0,started=0,dur=5,playing=false;
+function choose(group,attr,cb){document.querySelectorAll('#'+group+' .chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+group+' .chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');cb(b.dataset[attr])})}
+choose('chars','char',v=>character=v);choose('styles','style',v=>style=v);
+$('photo').onchange=e=>{let f=e.target.files[0];if(!f)return;if(f.size>6*1024*1024){$('photoName').textContent='حجم عکس باید کمتر از ۶ مگابایت باشد.';return}let im=new Image();im.onload=()=>photo=im;im.src=URL.createObjectURL(f);$('photoName').textContent='عکس انتخاب شد: '+f.name};
+function background(t){let w=c.width,h=c.height,gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#648fd2');gr.addColorStop(.62,'#f2b4cb');gr.addColorStop(1,'#ffe1a6');g.fillStyle=gr;g.fillRect(0,0,w,h);g.fillStyle='#fff0a8';g.beginPath();g.arc(w*.78,h*.2,Math.min(w,h)*.09,0,7);g.fill();for(let i=0;i<4;i++){let x=((i*260+t*15)%(w+130))-60,y=h*(.17+i%2*.1);g.fillStyle='#ffffffb9';g.beginPath();g.arc(x,y,22,0,7);g.arc(x+26,y-8,29,0,7);g.arc(x+53,y,21,0,7);g.fill()}g.fillStyle='#64c69b';g.beginPath();g.moveTo(0,h*.72);g.quadraticCurveTo(w*.28,h*.44,w*.53,h*.73);g.quadraticCurveTo(w*.8,h*.45,w,h*.7);g.lineTo(w,h);g.lineTo(0,h);g.fill();g.fillStyle='#318c76';g.beginPath();g.moveTo(0,h*.86);g.quadraticCurveTo(w*.45,h*.64,w*.72,h*.86);g.quadraticCurveTo(w*.86,h*.72,w,h*.84);g.lineTo(w,h);g.lineTo(0,h);g.fill();for(let i=0;i<15;i++){let x=(i*83+20)%w,y=h*.83+i%3*19;g.fillStyle=['#ffe27a','#ff8ebd','#fff'][i%3];g.beginPath();g.arc(x,y,5,0,7);g.fill()}}
+function drawHero(x,y,t){if(photo){g.save();g.beginPath();g.arc(x,y-42,Math.min(c.width,c.height)*.105,0,7);g.clip();g.drawImage(photo,x-Math.min(c.width,c.height)*.105,y-42-Math.min(c.width,c.height)*.105,Math.min(c.width,c.height)*.21,Math.min(c.width,c.height)*.21);g.restore();return}g.save();g.translate(x,y+Math.sin(t*4)*7);let s=Math.min(c.width,c.height)/540;g.scale(s,s);let colors={cat:'#f3a15c',rabbit:'#e8e7ef',bear:'#a97958',robot:'#8bd9d1'};g.fillStyle=colors[character];g.strokeStyle='#594c58';g.lineWidth=3;g.lineCap='round';
+if(character==='cat'){g.beginPath();g.moveTo(-32,-73);g.lineTo(-38,-116);g.lineTo(-7,-91);g.moveTo(32,-73);g.lineTo(38,-116);g.lineTo(7,-91);g.fill()}
+if(character==='rabbit'){g.beginPath();g.ellipse(-17,-117,12,39,-.2,0,7);g.ellipse(17,-117,12,39,.2,0,7);g.fill()}
+if(character==='bear'){g.beginPath();g.arc(-31,-103,15,0,7);g.arc(31,-103,15,0,7);g.fill()}
+g.beginPath();g.ellipse(0,-27,37,47,0,0,7);g.fill();g.beginPath();g.arc(0,-78,43,0,7);g.fill();g.fillStyle='#fff';g.beginPath();g.ellipse(-15,-82,8,11,0,0,7);g.ellipse(15,-82,8,11,0,0,7);g.fill();g.fillStyle='#26334b';g.beginPath();g.arc(-13,-81,4,0,7);g.arc(13,-81,4,0,7);g.fill();g.fillStyle='#ef8297';g.beginPath();g.arc(0,-64,5,0,7);g.fill();g.strokeStyle='#654653';g.lineWidth=2;g.beginPath();g.arc(0,-60,9,.2,2.9);g.stroke();g.fillStyle='#fbd0a5';g.beginPath();g.ellipse(-20,14,14,9,0,0,7);g.ellipse(20,14,14,9,0,0,7);g.fill();g.restore()}
+function paint(t){background(t);let w=c.width,h=c.height;drawHero(w*.22+(t*65%(w*.46)),h*.67,t);for(let i=0;i<3;i++){let x=w*.6+i*90+Math.sin(t*2+i)*20,y=h*.34+Math.cos(t*3+i)*28;g.fillStyle=['#ff7fc3','#fff07a','#8beaff'][i];g.beginPath();g.ellipse(x-8,y,10,7,0,0,7);g.ellipse(x+8,y,10,7,0,0,7);g.fill();g.strokeStyle='#473858';g.lineWidth=2;g.beginPath();g.moveTo(x,y-6);g.lineTo(x,y+7);g.stroke()}g.textAlign='center';g.font=`bold ${Math.max(16,c.width*.026)}px Vazirmatn, sans-serif`;g.fillStyle='#17213b';g.fillText('یک ماجراجویی دوست‌داشتنی',w/2,h-18)}
+function tick(){if(!playing)return;let elapsed=(performance.now()-started)/1000;$('clock').textContent='۰۰:'+String(Math.min(dur,Math.floor(elapsed))).padStart(2,'0');paint(elapsed);if(elapsed>=dur){playing=false;if(rec&&rec.state==='recording')rec.stop();$('dot').classList.remove('on');$('state').textContent='ویدیو آماده ذخیره است';return}requestAnimationFrame(tick)}
+function create(){if(!$('story').value.trim()){$('story').focus();$('state').textContent='اول داستانت را بنویس';return}if(!c.captureStream||!window.MediaRecorder){$('state').textContent='ضبط ویدیو در این مرورگر پشتیبانی نمی‌شود';return}dur=+$('duration').value;let r=$('ratio').value;c.width=r==='tall'?540:r==='square'?700:960;c.height=r==='tall'?960:r==='square'?700:540;$('placeholder').style.display='none';$('summary').style.display='block';$('summaryText').textContent=$('story').value+' | شخصیت: '+({cat:'گربه',rabbit:'خرگوش',bear:'خرس',robot:'ربات'}[character])+' | سبک: '+style;$('state').textContent='در حال ساخت انیمیشن…';$('dot').classList.add('on');$('save').disabled=true;$('again').disabled=true;chunks=[];blob=null;let stream=c.captureStream(30),mime=MediaRecorder.isTypeSupported('video/webm;codecs=vp9')?'video/webm;codecs=vp9':'video/webm';rec=new MediaRecorder(stream,{mimeType:mime});rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};rec.onstop=()=>{blob=new Blob(chunks,{type:'video/webm'});$('save').disabled=false;$('again').disabled=false};rec.start();playing=true;started=performance.now();tick()}
+$('make').onclick=create;$('again').onclick=create;$('save').onclick=()=>{if(!blob)return;let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-cartoon.webm';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2500)};
+$('voice').onclick=()=>{let text=$('story').value.trim();if(!text){$('state').textContent='اول داستانت را بنویس';return}if(!('speechSynthesis'in window)){$('state').textContent='خواندن متن در این مرورگر پشتیبانی نمی‌شود';return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(text);u.lang='fa-IR';u.rate=.9;speechSynthesis.speak(u)};
+paint(0);
+</script></body></html>
